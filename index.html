@@ -1,0 +1,2379 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070b16" id="theme-color-meta" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="🇻🇳 Share App Mod - Viet Hoa App Android VN 🇻🇳 - Cổng kết nối kênh chính thức Liquid Glass Luxury Emerald & Haute Emerald 3D Luxury." />
+  <!-- Canonical URL + social sharing metadata (added; original page content is unchanged) -->
+  <link rel="canonical" href="https://shareappmodviethoaappandroidvietnam.github.io/Join-Telegram/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:site_name" content="Share App Mod - Viet Hoa App Android" />
+  <meta property="og:url" content="https://shareappmodviethoaappandroidvietnam.github.io/Join-Telegram/" />
+  <meta property="og:title" content="🇻🇳 Share App Mod - Viet Hoa App Android VN 🇻🇳" />
+  <meta property="og:description" content="Tham gia kênh Telegram chính thức Share App Mod - Việt Hóa App Android. Cập nhật ứng dụng Mod và Việt Hóa mới nhất." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="🇻🇳 Share App Mod - Viet Hoa App Android VN 🇻🇳" />
+  <meta name="twitter:description" content="Tham gia kênh Telegram chính thức Share App Mod - Việt Hóa App Android." />
+  <title>🇻🇳 Share App Mod - Viet Hoa App Android VN 🇻🇳</title>
+
+  <!-- Be Vietnam Pro Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Three.js r128 with dual CDN fallback for real-time Haute Emerald 3D Android scene -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js';"></script>
+
+  <style>
+    /* ==========================================================================
+       1. HAUTE EMERALD LIQUID GLASS LUXURY DESIGN TOKENS
+       ========================================================================== */
+    :root {
+      --bg-dark: #070b16;
+      --bg-light: #dfe8fb;
+      --text-dark: #f4f7ff;
+      --text-light: #0f1a33;
+      --accent-sky: #5cc8ff;
+      --emerald-vivid: #10e58d;
+      --emerald-bright: #34d399;
+      --emerald-deep: #059669;
+      --emerald-mint: #6ee7b7;
+      --emerald-gold: #fde68a;
+
+      --bg-base: var(--bg-dark);
+      --text-primary: var(--text-dark);
+      --text-secondary: rgba(244, 247, 255, 0.86);
+      --text-muted: rgba(244, 247, 255, 0.64);
+
+      --glass-panel-bg: linear-gradient(
+        150deg,
+        rgba(9, 28, 25, 0.72) 0%,
+        rgba(7, 11, 22, 0.64) 52%,
+        rgba(6, 26, 22, 0.72) 100%
+      );
+      --glass-card-border: rgba(52, 211, 153, 0.42);
+      --glass-inner-highlight:
+        inset 0 1.5px 1.5px rgba(255, 255, 255, 0.45),
+        inset 0 -1.5px 2px rgba(0, 0, 0, 0.62);
+      --glass-shadow:
+        0 28px 68px -14px rgba(1, 5, 14, 0.88),
+        0 12px 30px -8px rgba(16, 229, 141, 0.24),
+        var(--glass-inner-highlight);
+
+      --subsurface-bg: rgba(8, 22, 24, 0.68);
+      --subsurface-border: rgba(52, 211, 153, 0.34);
+      --grid-line: rgba(16, 229, 141, 0.075);
+
+      /* Randomized Haute Emerald 3D Luxury Avatar Ring Gradients (Updated dynamically via JS) */
+      --avatar-emerald-ring-a: conic-gradient(from 15deg, #10e58d, #5cc8ff, #fde68a, #059669, #34d399, #10e58d);
+      --avatar-emerald-ring-b: conic-gradient(from 195deg, #6ee7b7, #059669, #5cc8ff, #10e58d, #fde68a, #6ee7b7);
+
+      --spot-x: 50%;
+      --spot-y: 22%;
+
+      --radius-card: 32px;
+      --radius-btn: 20px;
+      --radius-item: 18px;
+      --radius-pill: 999px;
+      --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html[data-theme="light"] {
+      --bg-base: var(--bg-light);
+      --text-primary: var(--text-light);
+      --text-secondary: rgba(15, 26, 51, 0.86);
+      --text-muted: rgba(15, 26, 51, 0.64);
+
+      --glass-panel-bg: linear-gradient(
+        150deg,
+        rgba(255, 255, 255, 0.82) 0%,
+        rgba(232, 248, 242, 0.72) 52%,
+        rgba(223, 232, 251, 0.82) 100%
+      );
+      --glass-card-border: rgba(5, 150, 105, 0.38);
+      --glass-inner-highlight:
+        inset 0 1.5px 1.5px rgba(255, 255, 255, 0.96),
+        inset 0 -1.5px 2px rgba(15, 26, 51, 0.08);
+      --glass-shadow:
+        0 24px 52px -14px rgba(15, 26, 51, 0.16),
+        0 10px 24px -8px rgba(5, 150, 105, 0.22),
+        var(--glass-inner-highlight);
+
+      --subsurface-bg: rgba(255, 255, 255, 0.76);
+      --subsurface-border: rgba(5, 150, 105, 0.30);
+      --grid-line: rgba(5, 150, 105, 0.075);
+    }
+
+    /* ==========================================================================
+       2. GLOBAL RESET & RESPONSIVE MOBILE / COMPUTER LAYOUT
+       ========================================================================== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: 'Be Vietnam Pro', sans-serif;
+      line-height: 1.58;
+      overflow-x: hidden;
+      position: relative;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      transition: background-color 0.45s var(--ease-luxury), color 0.45s var(--ease-luxury);
+    }
+
+    /* ==========================================================================
+       3. HAUTE EMERALD 3D ANDROID BACKGROUND & FLOATING MASCOTS STAGE
+       ========================================================================== */
+    .emerald-scene-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(16, 229, 141, 0.16), transparent 44%),
+        radial-gradient(circle at 82% 24%, rgba(92, 200, 255, 0.15), transparent 45%),
+        radial-gradient(circle at 50% 85%, rgba(5, 150, 105, 0.20), transparent 52%),
+        var(--bg-base);
+    }
+
+    .emerald-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 32px 32px;
+      mask-image: radial-gradient(ellipse 92% 86% at 50% 42%, #000 45%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 92% 86% at 50% 42%, #000 45%, transparent 100%);
+    }
+
+    .gradient-blur-orb {
+      position: absolute;
+      filter: blur(88px);
+      opacity: 0.42;
+      will-change: transform, border-radius;
+    }
+
+    .orb-one {
+      width: 340px;
+      height: 340px;
+      top: -80px;
+      left: -70px;
+      background: linear-gradient(135deg, #10e58d 0%, #059669 100%);
+      border-radius: 58% 42% 36% 64% / 56% 38% 62% 44%;
+      animation: orbDriftA 16s ease-in-out infinite alternate;
+    }
+
+    .orb-two {
+      width: 370px;
+      height: 370px;
+      top: 34%;
+      right: -110px;
+      background: linear-gradient(135deg, #34d399 0%, #5cc8ff 100%);
+      border-radius: 42% 58% 66% 34% / 44% 52% 48% 56%;
+      animation: orbDriftB 18s ease-in-out infinite alternate;
+    }
+
+    .orb-three {
+      width: 320px;
+      height: 320px;
+      bottom: -80px;
+      left: 10%;
+      background: linear-gradient(135deg, #059669 0%, #10e58d 100%);
+      border-radius: 50% 50% 38% 62% / 54% 46% 54% 46%;
+      animation: orbDriftC 17s ease-in-out infinite alternate;
+    }
+
+    @keyframes orbDriftA {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(45px, 50px) scale(1.1); }
+    }
+
+    @keyframes orbDriftB {
+      0% { transform: translate(0, 0) scale(1.04); }
+      100% { transform: translate(-50px, -40px) scale(0.95); }
+    }
+
+    @keyframes orbDriftC {
+      0% { transform: translate(0, 0) scale(0.96); }
+      100% { transform: translate(40px, -45px) scale(1.08); }
+    }
+
+    #haute-emerald-3d-canvas-wrap {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    #haute-emerald-3d-canvas-wrap canvas {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+    }
+
+    /* ==========================================================================
+       4. MAIN PORTAL CONTAINER & TOP BAR
+       ========================================================================== */
+    .portal-shell {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 18px 16px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    @media (min-width: 1024px) {
+      .portal-shell {
+        max-width: 520px;
+        padding-top: 26px;
+        padding-bottom: 60px;
+      }
+    }
+
+    .portal-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .glass-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      min-height: 42px;
+      padding: 8px 15px;
+      border-radius: var(--radius-pill);
+      background: var(--glass-panel-bg);
+      border: 1px solid var(--glass-card-border);
+      backdrop-filter: blur(22px) saturate(185%);
+      -webkit-backdrop-filter: blur(22px) saturate(185%);
+      box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.35), var(--glass-inner-highlight);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      transition: transform 0.3s var(--ease-luxury), border-color 0.3s ease;
+    }
+
+    .theme-toggle-btn {
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .theme-toggle-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--emerald-vivid);
+    }
+
+    .theme-toggle-btn:active {
+      transform: scale(0.96);
+    }
+
+    .led-pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald-vivid);
+      box-shadow: 0 0 8px var(--emerald-vivid), 0 0 14px var(--accent-sky);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .led-pulse-dot::after {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 1.5px solid var(--emerald-vivid);
+      animation: ledRingPulse 2.2s ease-out infinite;
+    }
+
+    @keyframes ledRingPulse {
+      0% { transform: scale(0.75); opacity: 0.9; }
+      80% { transform: scale(2.05); opacity: 0; }
+      100% { transform: scale(2.05); opacity: 0; }
+    }
+
+    .badge-tg-icon {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      filter: drop-shadow(0 2px 6px rgba(16, 229, 141, 0.45));
+    }
+
+    /* ==========================================================================
+       5. LIQUID GLASS LUXURY CARDS
+       ========================================================================== */
+    .liquid-glass-card {
+      position: relative;
+      border-radius: var(--radius-card);
+      background: var(--glass-panel-bg);
+      border: 1px solid var(--glass-card-border);
+      backdrop-filter: blur(24px) saturate(185%);
+      -webkit-backdrop-filter: blur(24px) saturate(185%);
+      box-shadow: var(--glass-shadow);
+      padding: 24px 20px;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(24px) scale(0.98);
+      animation: cardRiseIn 0.78s var(--ease-luxury) forwards;
+    }
+
+    .liquid-glass-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        380px circle at var(--spot-x) var(--spot-y),
+        rgba(16, 229, 141, 0.16),
+        rgba(92, 200, 255, 0.08) 45%,
+        transparent 75%
+      );
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .liquid-glass-card > *:not(.microchip-svg-bg) {
+      position: relative;
+      z-index: 1;
+    }
+
+    .card-rise-1 { animation-delay: 0.05s; }
+    .card-rise-2 { animation-delay: 0.14s; }
+    .card-rise-3 { animation-delay: 0.23s; }
+    .card-rise-4 { animation-delay: 0.32s; }
+
+    @keyframes cardRiseIn {
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* ==========================================================================
+       6. HERO SECTION, TRANSPARENT LOGO AVATAR & RANDOMIZED EMERALD 3D RING
+       ========================================================================== */
+    .hero-card {
+      text-align: center;
+      padding: 34px 20px 26px;
+    }
+
+    .microchip-svg-bg {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 340px;
+      height: 168px;
+      opacity: 0.65;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .chip-trace {
+      stroke: var(--emerald-vivid);
+      stroke-width: 1.35;
+      fill: none;
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: traceFlow 3.6s linear infinite;
+    }
+
+    .chip-trace.alt {
+      stroke: var(--accent-sky);
+      animation-delay: 1.8s;
+    }
+
+    .chip-node {
+      fill: var(--emerald-vivid);
+      animation: nodeBlink 2.3s ease-in-out infinite alternate;
+    }
+
+    @keyframes traceFlow {
+      0% { stroke-dashoffset: 200; opacity: 0.25; }
+      50% { opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 0.25; }
+    }
+
+    @keyframes nodeBlink {
+      0% { opacity: 0.4; r: 2.1; }
+      100% { opacity: 1; r: 3.4; }
+    }
+
+    .avatar-luxury-stage {
+      position: relative;
+      width: 176px;
+      height: 176px;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      animation: avatarFloat 5s ease-in-out infinite;
+    }
+
+    @keyframes avatarFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    /* Outer Haute Emerald 3D Luxury Randomized Gradient Ring */
+    .emerald-ring-outer {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      padding: 5.5px;
+      background: var(--avatar-emerald-ring-a);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      animation: ringSpinCW 7.5s linear infinite;
+      box-shadow:
+        0 0 28px rgba(16, 229, 141, 0.55),
+        inset 0 1px 2px rgba(255, 255, 255, 0.85);
+      transition: background 0.5s ease;
+    }
+
+    /* Inner Haute Emerald 3D Luxury Counter-Rotating Gradient Bezel */
+    .emerald-ring-inner {
+      position: absolute;
+      inset: 9px;
+      border-radius: 50%;
+      padding: 3px;
+      background: var(--avatar-emerald-ring-b);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      animation: ringSpinCCW 10s linear infinite;
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.45);
+      transition: background 0.5s ease;
+    }
+
+    @keyframes ringSpinCW {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes ringSpinCCW {
+      to { transform: rotate(-360deg); }
+    }
+
+    .avatar-glass-core {
+      position: relative;
+      width: 142px;
+      height: 142px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(
+        circle at 32% 28%,
+        rgba(16, 229, 141, 0.16) 0%,
+        rgba(92, 200, 255, 0.08) 55%,
+        transparent 76%
+      );
+      box-shadow:
+        inset 0 2px 10px rgba(255, 255, 255, 0.48),
+        0 14px 30px rgba(16, 229, 141, 0.28);
+      overflow: hidden;
+    }
+
+    .avatar-processed-canvas,
+    .avatar-fallback-img {
+      width: 132px;
+      height: 132px;
+      object-fit: contain;
+      border-radius: 50%;
+      display: block;
+      filter: drop-shadow(0 6px 14px rgba(16, 229, 141, 0.42));
+      transition: transform 0.45s var(--ease-luxury);
+    }
+
+    /* Fallback blending so dark edge never looks like a harsh black rectangle */
+    .avatar-fallback-img.no-canvas-blend {
+      mix-blend-mode: screen;
+      -webkit-mask-image: radial-gradient(circle, #000 56%, rgba(0, 0, 0, 0.8) 68%, transparent 76%);
+      mask-image: radial-gradient(circle, #000 56%, rgba(0, 0, 0, 0.8) 68%, transparent 76%);
+    }
+
+    html[data-theme="light"] .avatar-fallback-img.no-canvas-blend {
+      mix-blend-mode: normal;
+      background: radial-gradient(circle, rgba(7, 11, 22, 0.92) 56%, rgba(16, 229, 141, 0.22) 70%, transparent 76%);
+    }
+
+    .avatar-luxury-stage:hover .avatar-processed-canvas,
+    .avatar-luxury-stage:hover .avatar-fallback-img {
+      transform: scale(1.06);
+    }
+
+    .brand-main-title {
+      font-size: clamp(1.15rem, 4.4vw, 1.42rem);
+      font-weight: 800;
+      line-height: 1.38;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .channel-status-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(16, 229, 141, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.42);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--emerald-bright);
+      margin-bottom: 22px;
+    }
+
+    html[data-theme="light"] .channel-status-pill {
+      color: var(--emerald-deep);
+      background: rgba(5, 150, 105, 0.12);
+    }
+
+    /* ==========================================================================
+       7. ACTION BUTTONS WITH LEFT TELEGRAM LOGO + FLYING PAPER PLANE
+       ========================================================================== */
+    .action-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .ripple-surface {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ripple-wave {
+      position: absolute;
+      border-radius: 50%;
+      transform: scale(0);
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.68) 0%, rgba(16, 229, 141, 0.28) 60%, transparent 100%);
+      animation: rippleAnim 0.65s ease-out forwards;
+      pointer-events: none;
+    }
+
+    @keyframes rippleAnim {
+      to {
+        transform: scale(3.2);
+        opacity: 0;
+      }
+    }
+
+    .tg-left-cluster {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .tg-circle-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      filter: drop-shadow(0 3px 10px rgba(16, 185, 129, 0.52));
+      animation: tgBadgePulse 2.5s ease-in-out infinite, tgBadgeTilt 4.2s ease-in-out infinite;
+      transition: transform 0.35s var(--ease-luxury);
+    }
+
+    @keyframes tgBadgePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    @keyframes tgBadgeTilt {
+      0%, 100% { rotate: 0deg; }
+      50% { rotate: -5deg; }
+    }
+
+    .join-channel-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      width: 100%;
+      min-height: 60px;
+      padding: 14px 20px;
+      border-radius: var(--radius-btn);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #031c14;
+      background: linear-gradient(135deg, #a7f3d0 0%, #10e58d 48%, #5cc8ff 100%);
+      box-shadow:
+        0 16px 34px -6px rgba(16, 229, 141, 0.52),
+        0 0 0 1px rgba(255, 255, 255, 0.65),
+        inset 0 2px 3px rgba(255, 255, 255, 0.9);
+      transition: transform 0.35s var(--ease-luxury), box-shadow 0.35s var(--ease-luxury);
+    }
+
+    .join-channel-btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.78) 50%, transparent 100%);
+      animation: buttonSheen 3.6s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes buttonSheen {
+      0% { left: -100%; }
+      45%, 100% { left: 165%; }
+    }
+
+    .join-channel-btn:hover {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 22px 42px -6px rgba(16, 229, 141, 0.7);
+    }
+
+    .join-channel-btn:hover .tg-circle-mark,
+    .contact-tg-btn:hover .tg-circle-mark {
+      transform: scale(1.12);
+    }
+
+    .join-channel-btn:active {
+      transform: scale(0.98);
+    }
+
+    .bug-report-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 18px;
+      border-radius: var(--radius-btn);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      background: var(--subsurface-bg);
+      border: 1px solid var(--subsurface-border);
+      box-shadow: 0 10px 22px -8px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      transition: transform 0.3s var(--ease-luxury), border-color 0.3s ease, background 0.3s ease;
+    }
+
+    .bug-report-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--emerald-vivid);
+      background: rgba(16, 229, 141, 0.14);
+    }
+
+    .bug-report-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* ==========================================================================
+       8. PRICING TIERS SECTION
+       ========================================================================== */
+    .section-header-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .section-icon-box {
+      width: 42px;
+      height: 42px;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(16, 229, 141, 0.24), rgba(92, 200, 255, 0.1));
+      border: 1px solid rgba(52, 211, 153, 0.42);
+      color: var(--emerald-vivid);
+      flex-shrink: 0;
+    }
+
+    html[data-theme="light"] .section-icon-box {
+      color: var(--emerald-deep);
+    }
+
+    .section-title-text {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .section-subtitle-text {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .plans-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .plan-card-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      min-height: 68px;
+      padding: 14px 16px;
+      border-radius: var(--radius-item);
+      background: var(--subsurface-bg);
+      border: 1px solid var(--subsurface-border);
+      color: var(--text-primary);
+      text-align: left;
+      font-family: inherit;
+      cursor: pointer;
+      transition: transform 0.3s var(--ease-luxury), border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .plan-card-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--emerald-vivid);
+      box-shadow: 0 12px 24px -8px rgba(16, 229, 141, 0.28);
+    }
+
+    .plan-card-btn:active {
+      transform: scale(0.985);
+    }
+
+    .plan-card-btn.selected {
+      background: linear-gradient(135deg, rgba(16, 229, 141, 0.24), rgba(92, 200, 255, 0.1));
+      border: 1.5px solid var(--emerald-vivid);
+      box-shadow: 0 14px 28px -8px rgba(16, 229, 141, 0.34);
+    }
+
+    .plan-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .plan-arrow {
+      color: var(--emerald-vivid);
+      font-weight: 800;
+      font-size: 1.02rem;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    html[data-theme="light"] .plan-arrow {
+      color: var(--emerald-deep);
+    }
+
+    .plan-title-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .plan-name {
+      font-size: 0.94rem;
+      font-weight: 700;
+    }
+
+    .plan-badge {
+      font-size: 0.62rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: rgba(16, 229, 141, 0.2);
+      color: var(--emerald-bright);
+      border: 1px solid rgba(52, 211, 153, 0.38);
+    }
+
+    html[data-theme="light"] .plan-badge {
+      color: var(--emerald-deep);
+    }
+
+    .plan-badge.hot {
+      background: rgba(253, 230, 138, 0.22);
+      color: var(--emerald-gold);
+      border-color: rgba(253, 230, 138, 0.45);
+    }
+
+    html[data-theme="light"] .plan-badge.hot {
+      color: #92400e;
+    }
+
+    .plan-bonus {
+      display: inline-block;
+      margin-top: 3px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--emerald-bright);
+      white-space: pre-wrap;
+    }
+
+    html[data-theme="light"] .plan-bonus {
+      color: var(--emerald-deep);
+    }
+
+    .plan-price {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--emerald-vivid);
+      white-space: nowrap;
+      padding: 6px 11px;
+      border-radius: 12px;
+      background: rgba(16, 229, 141, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.34);
+    }
+
+    html[data-theme="light"] .plan-price {
+      color: var(--emerald-deep);
+    }
+
+    /* ==========================================================================
+       9. QR TRANSFER CODE & TELEGRAM CONTACT BUTTON
+       ========================================================================== */
+    .qr-section-body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .selected-plan-indicator {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      width: 100%;
+      padding: 9px 14px;
+      border-radius: var(--radius-item);
+      background: rgba(16, 229, 141, 0.13);
+      border: 1px solid rgba(52, 211, 153, 0.34);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .qr-frame-box {
+      position: relative;
+      width: 100%;
+      max-width: 276px;
+      padding: 15px;
+      border-radius: 26px;
+      background: #ffffff;
+      border: 2px solid rgba(16, 229, 141, 0.85);
+      box-shadow:
+        0 20px 42px -12px rgba(0, 0, 0, 0.5),
+        0 0 32px rgba(16, 229, 141, 0.35);
+      cursor: zoom-in;
+      transition: transform 0.35s var(--ease-luxury), box-shadow 0.35s var(--ease-luxury);
+    }
+
+    .qr-frame-box:hover {
+      transform: scale(1.025);
+      box-shadow:
+        0 24px 48px -10px rgba(0, 0, 0, 0.58),
+        0 0 42px rgba(16, 229, 141, 0.55);
+    }
+
+    .qr-frame-box img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      border-radius: 14px;
+      display: block;
+    }
+
+    .qr-scan-line {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      height: 3px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, transparent, #059669, #10e58d, #059669, transparent);
+      box-shadow: 0 0 12px #10e58d;
+      animation: qrScanSweep 3.2s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes qrScanSweep {
+      0%, 100% { top: 18px; opacity: 0.35; }
+      50% { top: calc(100% - 20px); opacity: 0.95; }
+    }
+
+    .qr-actions-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .qr-tool-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 46px;
+      padding: 10px 12px;
+      border-radius: 15px;
+      background: var(--subsurface-bg);
+      border: 1px solid var(--subsurface-border);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.81rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.3s var(--ease-luxury), border-color 0.3s ease, background 0.3s ease;
+    }
+
+    .qr-tool-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--emerald-vivid);
+      background: rgba(16, 229, 141, 0.14);
+    }
+
+    .qr-tool-btn:active {
+      transform: scale(0.97);
+    }
+
+    .contact-tg-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      width: 100%;
+      min-height: 60px;
+      padding: 14px 20px;
+      border-radius: var(--radius-btn);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--text-primary);
+      background: linear-gradient(135deg, rgba(16, 229, 141, 0.24), rgba(92, 200, 255, 0.14));
+      border: 1.35px solid var(--emerald-vivid);
+      box-shadow: 0 14px 28px -8px rgba(16, 229, 141, 0.34), inset 0 1px 1px rgba(255, 255, 255, 0.36);
+      transition: transform 0.35s var(--ease-luxury), background 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .contact-tg-btn:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, rgba(16, 229, 141, 0.34), rgba(92, 200, 255, 0.2));
+      box-shadow: 0 18px 34px -6px rgba(16, 229, 141, 0.48);
+    }
+
+    .contact-tg-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* ==========================================================================
+       10. COMMUNITY FOOTER
+       ========================================================================== */
+    .community-footer {
+      text-align: center;
+      padding: 22px 18px;
+    }
+
+    .footer-brand-name {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .footer-desc {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      max-width: 400px;
+      margin: 0 auto 12px;
+    }
+
+    .footer-meta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .top-scroll-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--subsurface-bg);
+      border: 1px solid var(--subsurface-border);
+      color: var(--emerald-vivid);
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    html[data-theme="light"] .top-scroll-btn {
+      color: var(--emerald-deep);
+    }
+
+    /* ==========================================================================
+       11. QR ZOOM MODAL & TOAST NOTIFICATION
+       ========================================================================== */
+    .qr-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(4, 10, 18, 0.86);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .qr-modal-backdrop.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .qr-modal-card {
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 28px;
+      max-width: 360px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.65), 0 0 36px rgba(16, 229, 141, 0.4);
+      transform: scale(0.92);
+      transition: transform 0.35s var(--ease-luxury);
+    }
+
+    .qr-modal-backdrop.open .qr-modal-card {
+      transform: scale(1);
+    }
+
+    .qr-modal-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 18px;
+      display: block;
+      margin-bottom: 14px;
+    }
+
+    .qr-modal-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .qr-modal-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .qr-modal-action.download {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .qr-modal-action.close {
+      background: #070b16;
+      color: #f4f7ff;
+    }
+
+    .toast-banner {
+      position: fixed;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      z-index: 120;
+      background: rgba(7, 11, 22, 0.94);
+      color: #f4f7ff;
+      border: 1px solid var(--emerald-vivid);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.5), 0 0 20px rgba(16, 229, 141, 0.35);
+      backdrop-filter: blur(16px);
+      padding: 11px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      font-weight: 600;
+      max-width: 92vw;
+      text-align: center;
+      opacity: 0;
+      transition: all 0.35s var(--ease-luxury);
+      pointer-events: none;
+    }
+
+    .toast-banner.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 375px) {
+      .portal-shell { padding: 14px 12px 38px; gap: 15px; }
+      .liquid-glass-card { padding: 20px 15px; border-radius: 26px; }
+      .plan-card-btn { padding: 13px 12px; }
+      .plan-name { font-size: 0.88rem; }
+      .plan-price { font-size: 0.86rem; padding: 6px 9px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Haute Emerald 3D Android Technology Backdrop & Floating Green Android Mascots -->
+  <div class="emerald-scene-backdrop" aria-hidden="true">
+    <div class="emerald-grid-overlay"></div>
+    <div class="gradient-blur-orb orb-one"></div>
+    <div class="gradient-blur-orb orb-two"></div>
+    <div class="gradient-blur-orb orb-three"></div>
+    <div id="haute-emerald-3d-canvas-wrap"></div>
+  </div>
+
+  <!-- Main Portal Container -->
+  <main class="portal-shell">
+
+    <!-- Top Status & Theme Bar -->
+    <header class="portal-topbar">
+      <div class="glass-chip">
+        <!-- Telegram Logo replacing checkmark circle next to Official Telegram Channel -->
+        <svg class="badge-tg-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="tgBadgeGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#5cc8ff" />
+              <stop offset="55%" stop-color="#29b6f6" />
+              <stop offset="100%" stop-color="#10e58d" />
+            </linearGradient>
+          </defs>
+          <circle cx="12" cy="12" r="11.5" fill="url(#tgBadgeGrad)" />
+          <path d="M5.45 11.78c3.48-1.51 5.8-2.51 6.96-3 3.31-1.38 4-1.62 4.45-1.63.1 0 .32.02.46.14.12.1.15.23.17.32.02.1.04.31.02.48-.18 1.89-.95 6.47-1.35 8.59-.17.9-.5 1.2-.82 1.23-.7.06-1.22-.46-1.89-.9-1.05-.69-1.64-1.12-2.66-1.79-1.18-.77-.41-1.2.26-1.9.18-.18 3.23-2.96 3.29-3.21.01-.03.01-.15-.06-.21-.07-.06-.17-.04-.25-.02-.11.02-1.78 1.13-5.03 3.33-.48.33-.91.49-1.29.48-.43-.01-1.24-.24-1.85-.44-.75-.24-1.34-.37-1.29-.79.03-.22.33-.44.89-.67Z" fill="#ffffff" />
+        </svg>
+        <span>Official Telegram Channel</span>
+      </div>
+
+      <button type="button" class="glass-chip theme-toggle-btn" id="themeToggleBtn" aria-label="Chuyển đổi giao diện Sáng hoặc Tối">
+        <svg id="themeIconSvg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <span id="themeToggleLabel">Light Mode</span>
+      </button>
+    </header>
+
+    <!-- 1, 2, 3, 4: Hero Brand Card -->
+    <section class="liquid-glass-card hero-card card-rise-1" aria-labelledby="brandHeading">
+      <!-- Microchip Circuit Trace SVG -->
+      <svg class="microchip-svg-bg" viewBox="0 0 340 168" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path class="chip-trace" d="M10 38 H82 L104 60 H136" />
+        <path class="chip-trace alt" d="M10 98 H72 L94 76 H136" />
+        <path class="chip-trace" d="M330 38 H258 L236 60 H204" />
+        <path class="chip-trace alt" d="M330 98 H268 L246 76 H204" />
+        <circle class="chip-node" cx="10" cy="38" r="2.5" />
+        <circle class="chip-node" cx="10" cy="98" r="2.5" />
+        <circle class="chip-node" cx="330" cy="38" r="2.5" />
+        <circle class="chip-node" cx="330" cy="98" r="2.5" />
+      </svg>
+
+      <!-- 1. Centered Logo Avatar with Black Background Removed + Randomized Haute Emerald 3D Ring -->
+      <div class="avatar-luxury-stage" id="avatarStage" title="Chạm để đổi dải màu Haute Emerald 3D ngẫu nhiên">
+        <div class="emerald-ring-outer" id="emeraldRingOuter" aria-hidden="true"></div>
+        <div class="emerald-ring-inner" id="emeraldRingInner" aria-hidden="true"></div>
+        <div class="avatar-glass-core">
+          <canvas id="avatarProcessedCanvas" class="avatar-processed-canvas" width="256" height="256" style="display: none;" aria-label="Logo 🇻🇳 Share App Mod - Viet Hoa App Android VN 🇻🇳"></canvas>
+          <img
+            id="avatarFallbackImg"
+            class="avatar-fallback-img no-canvas-blend"
+            src="https://lh3.googleusercontent.com/pw/AP1GczMDary6UTr0959o1yQGc6UFQkQ8uX8WcCMuG3bgm8Y1ohGLbhp6OEwpmThGOv4Sg_utDAFb7CNQpOO4lzklpyz90a5Pb4vVjdfPTIn-2w20BvoeKP372V0gMMW1T2NeQTlVMsC8zAUoaCyxZEtEwDW7=w720-h720-s-no-gm?authuser=0"
+            alt="Logo 🇻🇳 Share App Mod - Viet Hoa App Android VN 🇻🇳"
+            onerror="this.src='https://placehold.co/320x320/070b16/10e58d?text=SAM+VN'"
+          />
+        </div>
+      </div>
+
+      <!-- 2. Brand Title -->
+      <h1 class="brand-main-title" id="brandHeading">
+        🇻🇳 𝗦𝗵𝗮𝗿𝗲 𝗔𝗽𝗽 𝗠𝗼𝗱 - 𝗩𝗶𝗲𝘁 𝗛𝗼𝗮 𝗔𝗽𝗽 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 𝗩𝗡 🇻🇳
+      </h1>
+
+      <!-- Official Channel Subtitle -->
+      <div class="channel-status-pill">
+        <span class="led-pulse-dot" aria-hidden="true"></span>
+        <span>Tham gia kênh chính thức của chúng tôi</span>
+      </div>
+
+      <!-- 3 & 4. Join Channel Button (Animated Telegram Logo on Left) & Bug Report Button -->
+      <div class="action-stack">
+        <a
+          href="https://t.me/+PkgxGfTKpVZlMzU1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="join-channel-btn ripple-surface"
+        >
+          <span class="tg-left-cluster" aria-hidden="true">
+            <svg class="tg-circle-mark" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="tgJoinGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#6ee7b7" />
+                  <stop offset="52%" stop-color="#29b6f6" />
+                  <stop offset="100%" stop-color="#10b981" />
+                </linearGradient>
+              </defs>
+              <circle cx="12" cy="12" r="11.5" fill="url(#tgJoinGrad)" stroke="#ffffff" stroke-width="1.2" />
+              <path d="M5.45 11.78c3.48-1.51 5.8-2.51 6.96-3 3.31-1.38 4-1.62 4.45-1.63.1 0 .32.02.46.14.12.1.15.23.17.32.02.1.04.31.02.48-.18 1.89-.95 6.47-1.35 8.59-.17.9-.5 1.2-.82 1.23-.7.06-1.22-.46-1.89-.9-1.05-.69-1.64-1.12-2.66-1.79-1.18-.77-.41-1.2.26-1.9.18-.18 3.23-2.96 3.29-3.21.01-.03.01-.15-.06-.21-.07-.06-.17-.04-.25-.02-.11.02-1.78 1.13-5.03 3.33-.48.33-.91.49-1.29.48-.43-.01-1.24-.24-1.85-.44-.75-.24-1.34-.37-1.29-.79.03-.22.33-.44.89-.67Z" fill="#ffffff" />
+            </svg>
+          </span>
+          <span>Tham gia kênh</span>
+        </a>
+
+        <a
+          href="https://shareappmodviethoaappandroidvietnam.github.io/ReportApplicationError/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bug-report-btn ripple-surface"
+        >
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m8 2 1.88 1.88"></path>
+            <path d="M14.12 3.88 16 2"></path>
+            <path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"></path>
+            <path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"></path>
+            <path d="M12 20v-9"></path>
+            <path d="M6.53 9C4.6 8.8 3 7.1 3 5"></path>
+            <path d="M6 13H2"></path>
+            <path d="M3 21c0-2.1 1.7-3.9 3.8-4"></path>
+            <path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"></path>
+            <path d="M22 13h-4"></path>
+            <path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"></path>
+          </svg>
+          <span>Báo Cáo Lỗi Ứng Dụng</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 5. Các gói cước tham gia kênh -->
+    <section class="liquid-glass-card card-rise-2" aria-labelledby="plansHeading">
+      <div class="section-header-row">
+        <div class="section-icon-box" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"></path>
+          </svg>
+        </div>
+        <div>
+          <h2 class="section-title-text" id="plansHeading">Các gói cước tham gia kênh</h2>
+          <p class="section-subtitle-text">Chọn gói cước để hiển thị thông tin tương ứng bên dưới</p>
+        </div>
+      </div>
+
+      <div class="plans-list" role="radiogroup" aria-label="Các gói cước tham gia kênh">
+        <!-- Gói 1 Tháng -->
+        <button
+          type="button"
+          class="plan-card-btn selected ripple-surface"
+          data-plan="Gói 1 Tháng (🎁 Tặng 1  ngày): 35.000VNĐ"
+          aria-checked="true"
+        >
+          <div class="plan-left">
+            <span class="plan-arrow">➽</span>
+            <div>
+              <div class="plan-title-line">
+                <span class="plan-name">Gói 1 Tháng</span>
+                <span class="plan-badge">VIP 1M</span>
+              </div>
+              <span class="plan-bonus">(🎁 Tặng 1  ngày)</span>
+            </div>
+          </div>
+          <span class="plan-price">35.000VNĐ</span>
+        </button>
+
+        <!-- Gói 3 Tháng -->
+        <button
+          type="button"
+          class="plan-card-btn ripple-surface"
+          data-plan="Gói 3 Tháng (🎁 Tặng 1  tuần): 100.000VNĐ"
+          aria-checked="false"
+        >
+          <div class="plan-left">
+            <span class="plan-arrow">➽</span>
+            <div>
+              <div class="plan-title-line">
+                <span class="plan-name">Gói 3 Tháng</span>
+                <span class="plan-badge hot">PHỔ BIẾN</span>
+              </div>
+              <span class="plan-bonus">(🎁 Tặng 1  tuần)</span>
+            </div>
+          </div>
+          <span class="plan-price">100.000VNĐ</span>
+        </button>
+
+        <!-- Gói 6 Tháng -->
+        <button
+          type="button"
+          class="plan-card-btn ripple-surface"
+          data-plan="Gói 6 Tháng (🎁 Tặng 1 Tháng) 190.000VNĐ"
+          aria-checked="false"
+        >
+          <div class="plan-left">
+            <span class="plan-arrow">➽</span>
+            <div>
+              <div class="plan-title-line">
+                <span class="plan-name">Gói 6 Tháng</span>
+                <span class="plan-badge hot">SIÊU ƯU ĐÃI</span>
+              </div>
+              <span class="plan-bonus">(🎁 Tặng 1 Tháng)</span>
+            </div>
+          </div>
+          <span class="plan-price">190.000VNĐ</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 6 & 7. Mã QR Chuyển Khoản & Telegram Contact -->
+    <section class="liquid-glass-card card-rise-3" id="qrPaymentSection" aria-labelledby="qrPaymentHeading">
+      <div class="section-header-row">
+        <div class="section-icon-box" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          </svg>
+        </div>
+        <div>
+          <h2 class="section-title-text" id="qrPaymentHeading">Mã QR Chuyển Khoản tham gia kênh</h2>
+          <p class="section-subtitle-text">Quét mã QR hoặc chạm để phóng to toàn màn hình</p>
+        </div>
+      </div>
+
+      <div class="qr-section-body">
+        <div class="selected-plan-indicator" id="selectedPlanDisplay">
+          <span class="led-pulse-dot" aria-hidden="true"></span>
+          <span>Gói đã chọn: <strong>Gói 1 Tháng (🎁 Tặng 1  ngày): 35.000VNĐ</strong></span>
+        </div>
+
+        <!-- 6. QR Transfer Image Box -->
+        <div class="qr-frame-box" id="qrFrameBox" role="button" tabindex="0" aria-label="Phóng to Mã QR Chuyển Khoản">
+          <div class="qr-scan-line" aria-hidden="true"></div>
+          <img
+            src="https://lh3.googleusercontent.com/pw/AP1GczNhc8Z60IdvJ6OPHI7a1xZULy33TE37QmKrhMS3selqbzxGLuqBHjGv4_ElGMV5aRLklphdP_kpKSbF1BBpOwLf0jNHBMWuEhXqNAvr_RUibftFpEo4wDgcW9YsNeoqqTRHlrZF7xKhrgdfCpaaApYN=w720-h720-s-no-gm?authuser=0"
+            alt="Mã QR Chuyển Khoản tham gia kênh Share App Mod - Viet Hoa App Android VN"
+            onerror="this.src='https://placehold.co/500x500/ffffff/070b16?text=QR+CHUYEN+KHOAN'"
+          />
+        </div>
+
+        <!-- QR Helper Actions -->
+        <div class="qr-actions-grid">
+          <button type="button" class="qr-tool-btn ripple-surface" id="openQrModalBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Phóng to mã QR</span>
+          </button>
+
+          <button type="button" class="qr-tool-btn ripple-surface" id="copyTransferTextBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>Sao chép nội dung</span>
+          </button>
+        </div>
+
+        <!-- 7. Telegram Contact Button (Animated Telegram Logo on Left) -->
+        <a
+          href="https://t.me/ShareAppModVietHoaAppAndroidVN"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-tg-btn ripple-surface"
+        >
+          <span class="tg-left-cluster" aria-hidden="true">
+            <svg class="tg-circle-mark" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="tgContactGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#34d399" />
+                  <stop offset="55%" stop-color="#5cc8ff" />
+                  <stop offset="100%" stop-color="#10b981" />
+                </linearGradient>
+              </defs>
+              <circle cx="12" cy="12" r="11.5" fill="url(#tgContactGrad)" stroke="#6ee7b7" stroke-width="1.2" />
+              <path d="M5.45 11.78c3.48-1.51 5.8-2.51 6.96-3 3.31-1.38 4-1.62 4.45-1.63.1 0 .32.02.46.14.12.1.15.23.17.32.02.1.04.31.02.48-.18 1.89-.95 6.47-1.35 8.59-.17.9-.5 1.2-.82 1.23-.7.06-1.22-.46-1.89-.9-1.05-.69-1.64-1.12-2.66-1.79-1.18-.77-.41-1.2.26-1.9.18-.18 3.23-2.96 3.29-3.21.01-.03.01-.15-.06-.21-.07-.06-.17-.04-.25-.02-.11.02-1.78 1.13-5.03 3.33-.48.33-.91.49-1.29.48-.43-.01-1.24-.24-1.85-.44-.75-.24-1.34-.37-1.29-.79.03-.22.33-.44.89-.67Z" fill="#ffffff" />
+            </svg>
+          </span>
+          <span>Telegram Contact</span>
+        </a>
+      </div>
+      <!-- 8. Community Footer -->
+    <footer class="liquid-glass-card community-footer card-rise-4">
+      <div class="footer-brand-name">
+        🇻🇳 𝗦𝗵𝗮𝗿𝗲 𝗔𝗽𝗽 𝗠𝗼𝗱 - 𝗩𝗶𝗲𝘁 𝗛𝗼𝗮 𝗔𝗽𝗽 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 𝗩𝗡 🇻🇳
+      </div>
+      <p class="footer-desc">
+        Kênh Telegram chuyên chia sẻ các ứng dụng Mod - Việt Hóa cho Android — 
+        Kênh 🇻🇳 𝗦𝗵𝗮𝗿𝗲 𝗔𝗽𝗽 𝗠𝗼𝗱 - 𝗩𝗶𝗲𝘁 𝗛𝗼𝗮 𝗔𝗽𝗽 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 𝗩𝗡 🇻🇳 Nói không: • 💬 Không có Dialog - • 🦠 Không dính virus • 🔄 Luôn cập nhật các ứng dụng Mod - Việt Hóa với phiên bản mới nhất
+      </p>
+      <div class="footer-meta">
+        <span><a href="https://t.me/+PkgxGfTKpVZlMzU1" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">Kênh Telegram</a> • <a href="https://shareappmodviethoaappandroidvietnam.github.io/ReportApplicationError/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">Báo lỗi</a> • <a href="https://t.me/ShareAppModVietHoaAppAndroidVN" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">Liên hệ</a></span>
+        <span>•</span>
+        <span>© <span id="currentYearSpan">2026</span> 🇻🇳 𝗦𝗵𝗮𝗿𝗲 𝗔𝗽𝗽 𝗠𝗼𝗱 - 𝗩𝗶𝗲𝘁 𝗛𝗼𝗮 𝗔𝗽𝗽 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 𝗩𝗡 🇻🇳</span>
+        <span>•</span>
+        <button type="button" class="top-scroll-btn" id="scrollTopBtn" aria-label="Cuộn lên đầu trang">
+          <span>Lên đầu trang</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </button>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Fullscreen QR Zoom Modal -->
+  <div class="qr-modal-backdrop" id="qrModalBackdrop" role="dialog" aria-modal="true" aria-label="Mã QR Chuyển Khoản phóng to">
+    <div class="qr-modal-card">
+      <img
+        src="https://lh3.googleusercontent.com/pw/AP1GczNhc8Z60IdvJ6OPHI7a1xZULy33TE37QmKrhMS3selqbzxGLuqBHjGv4_ElGMV5aRLklphdP_kpKSbF1BBpOwLf0jNHBMWuEhXqNAvr_RUibftFpEo4wDgcW9YsNeoqqTRHlrZF7xKhrgdfCpaaApYN=w720-h720-s-no-gm?authuser=0"
+        alt="Mã QR Chuyển Khoản tham gia kênh"
+      />
+      <div class="qr-modal-btns">
+        <a
+          href="https://lh3.googleusercontent.com/pw/AP1GczNhc8Z60IdvJ6OPHI7a1xZULy33TE37QmKrhMS3selqbzxGLuqBHjGv4_ElGMV5aRLklphdP_kpKSbF1BBpOwLf0jNHBMWuEhXqNAvr_RUibftFpEo4wDgcW9YsNeoqqTRHlrZF7xKhrgdfCpaaApYN=w720-h720-s-no-gm?authuser=0"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="qr-modal-action download"
+        >
+          Mở ảnh gốc
+        </a>
+        <button type="button" class="qr-modal-action close" id="closeQrModalBtn">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Banner -->
+  <div class="toast-banner" id="toastBanner" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      /* ========================================================================
+         1. RANDOMIZED HAUTE EMERALD 3D LUXURY AVATAR RING GRADIENTS
+         ======================================================================== */
+      const emeraldLuxurySwatches = [
+        ['#10b981', '#34d399', '#5cc8ff', '#fde68a', '#059669', '#6ee7b7'],
+        ['#059669', '#10b981', '#6ee7b7', '#5cc8ff', '#fde68a', '#34d399'],
+        ['#34d399', '#6ee7b7', '#5cc8ff', '#10b981', '#fde68a', '#059669'],
+        ['#10b981', '#5cc8ff', '#34d399', '#fde68a', '#059669', '#6ee7b7'],
+        ['#059669', '#34d399', '#10b981', '#5cc8ff', '#fde68a', '#6ee7b7']
+      ];
+
+      function randomizeEmeraldAvatarRing() {
+        const palette = emeraldLuxurySwatches[Math.floor(Math.random() * emeraldLuxurySwatches.length)];
+        const orderA = [...palette].sort(() => Math.random() - 0.5);
+        const orderB = [...palette].sort(() => Math.random() - 0.5);
+        const degA = Math.floor(Math.random() * 360);
+        const degB = Math.floor(Math.random() * 360);
+
+        document.documentElement.style.setProperty(
+          '--avatar-emerald-ring-a',
+          `conic-gradient(from ${degA}deg, ${orderA.join(', ')}, ${orderA[0]})`
+        );
+        document.documentElement.style.setProperty(
+          '--avatar-emerald-ring-b',
+          `conic-gradient(from ${degB}deg, ${orderB.join(', ')}, ${orderB[0]})`
+        );
+      }
+      randomizeEmeraldAvatarRing();
+
+      const avatarStage = document.getElementById('avatarStage');
+      if (avatarStage) {
+        avatarStage.addEventListener('click', randomizeEmeraldAvatarRing);
+      }
+
+      /* ========================================================================
+         2. REMOVE BLACK BACKGROUND FROM LOGO AVATAR (removeBlackBackgroundFromLogo)
+         ======================================================================== */
+      const AVATAR_LOGO_URL =
+        'https://lh3.googleusercontent.com/pw/AP1GczMDary6UTr0959o1yQGc6UFQkQ8uX8WcCMuG3bgm8Y1ohGLbhp6OEwpmThGOv4Sg_utDAFb7CNQpOO4lzklpyz90a5Pb4vVjdfPTIn-2w20BvoeKP372V0gMMW1T2NeQTlVMsC8zAUoaCyxZEtEwDW7=w720-h720-s-no-gm?authuser=0';
+
+      function removeBlackBackgroundFromLogo() {
+        const canvas = document.getElementById('avatarProcessedCanvas');
+        const fallbackImg = document.getElementById('avatarFallbackImg');
+        if (!canvas || !fallbackImg) return;
+
+        const ctx = canvas.getContext('2d', { willReadFrequently: true });
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+
+        img.onload = function () {
+          try {
+            const size = 256;
+            canvas.width = size;
+            canvas.height = size;
+            ctx.clearRect(0, 0, size, size);
+            ctx.drawImage(img, 0, 0, size, size);
+
+            const imageData = ctx.getImageData(0, 0, size, size);
+            const px = imageData.data;
+            const total = size * size;
+            const visited = new Uint8Array(total);
+            const isBg = new Uint8Array(total);
+            const bfsQueue = new Int32Array(total);
+            let head = 0;
+            let tail = 0;
+
+            function pixelDarknessMetric(pixelIndex) {
+              const offset = pixelIndex * 4;
+              const r = px[offset];
+              const g = px[offset + 1];
+              const b = px[offset + 2];
+              const luma = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+              const peak = Math.max(r, g, b);
+              return Math.max(luma, peak * 0.86);
+            }
+
+            const bgThreshold = 54;
+
+            // Seed flood-fill from image border edges to remove exterior black background
+            for (let x = 0; x < size; x++) {
+              const top = x;
+              const bottom = (size - 1) * size + x;
+              if (!visited[top] && pixelDarknessMetric(top) < bgThreshold) {
+                visited[top] = 1;
+                isBg[top] = 1;
+                bfsQueue[tail++] = top;
+              }
+              if (!visited[bottom] && pixelDarknessMetric(bottom) < bgThreshold) {
+                visited[bottom] = 1;
+                isBg[bottom] = 1;
+                bfsQueue[tail++] = bottom;
+              }
+            }
+
+            for (let y = 0; y < size; y++) {
+              const left = y * size;
+              const right = y * size + (size - 1);
+              if (!visited[left] && pixelDarknessMetric(left) < bgThreshold) {
+                visited[left] = 1;
+                isBg[left] = 1;
+                bfsQueue[tail++] = left;
+              }
+              if (!visited[right] && pixelDarknessMetric(right) < bgThreshold) {
+                visited[right] = 1;
+                isBg[right] = 1;
+                bfsQueue[tail++] = right;
+              }
+            }
+
+            while (head < tail) {
+              const curr = bfsQueue[head++];
+              const cx = curr % size;
+              const cy = (curr - cx) / size;
+
+              if (cx > 0) {
+                const n = curr - 1;
+                if (!visited[n]) {
+                  visited[n] = 1;
+                  if (pixelDarknessMetric(n) < bgThreshold) {
+                    isBg[n] = 1;
+                    bfsQueue[tail++] = n;
+                  }
+                }
+              }
+              if (cx < size - 1) {
+                const n = curr + 1;
+                if (!visited[n]) {
+                  visited[n] = 1;
+                  if (pixelDarknessMetric(n) < bgThreshold) {
+                    isBg[n] = 1;
+                    bfsQueue[tail++] = n;
+                  }
+                }
+              }
+              if (cy > 0) {
+                const n = curr - size;
+                if (!visited[n]) {
+                  visited[n] = 1;
+                  if (pixelDarknessMetric(n) < bgThreshold) {
+                    isBg[n] = 1;
+                    bfsQueue[tail++] = n;
+                  }
+                }
+              }
+              if (cy < size - 1) {
+                const n = curr + size;
+                if (!visited[n]) {
+                  visited[n] = 1;
+                  if (pixelDarknessMetric(n) < bgThreshold) {
+                    isBg[n] = 1;
+                    bfsQueue[tail++] = n;
+                  }
+                }
+              }
+            }
+
+            const center = size / 2;
+            const maxRadius = center * 0.96;
+
+            for (let y = 0; y < size; y++) {
+              for (let x = 0; x < size; x++) {
+                const pIdx = y * size + x;
+                const idx = pIdx * 4;
+                const dx = x - center;
+                const dy = y - center;
+                const dist = Math.hypot(dx, dy);
+
+                if (dist > maxRadius) {
+                  px[idx + 3] = 0;
+                } else if (isBg[pIdx]) {
+                  const metric = pixelDarknessMetric(pIdx);
+                  if (metric < 18) {
+                    px[idx + 3] = 0;
+                  } else {
+                    const ratio = (metric - 18) / (bgThreshold - 18);
+                    const softAlpha = ratio * ratio;
+                    px[idx + 3] = Math.round(px[idx + 3] * softAlpha);
+                    const lift = 1 / Math.max(0.32, ratio);
+                    px[idx] = Math.min(255, Math.round(px[idx] * lift));
+                    px[idx + 1] = Math.min(255, Math.round(px[idx + 1] * lift));
+                    px[idx + 2] = Math.min(255, Math.round(px[idx + 2] * lift));
+                  }
+                }
+              }
+            }
+
+            ctx.putImageData(imageData, 0, 0);
+            canvas.style.display = 'block';
+            fallbackImg.style.display = 'none';
+          } catch (e) {
+            canvas.style.display = 'none';
+            fallbackImg.style.display = 'block';
+          }
+        };
+
+        img.onerror = function () {
+          canvas.style.display = 'none';
+          fallbackImg.style.display = 'block';
+        };
+
+        img.src = AVATAR_LOGO_URL;
+      }
+
+      removeBlackBackgroundFromLogo();
+
+      /* ========================================================================
+         3. THEME SWITCHER (DARK #070b16 / LIGHT #dfe8fb)
+         ======================================================================== */
+      const htmlEl = document.documentElement;
+      const themeToggleBtn = document.getElementById('themeToggleBtn');
+      const themeToggleLabel = document.getElementById('themeToggleLabel');
+      const themeIconSvg = document.getElementById('themeIconSvg');
+      const themeColorMeta = document.getElementById('theme-color-meta');
+
+      const sunSvg = `
+        <circle cx="12" cy="12" r="5"></circle>
+        <line x1="12" y1="1" x2="12" y2="3"></line>
+        <line x1="12" y1="21" x2="12" y2="23"></line>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+        <line x1="1" y1="12" x2="3" y2="12"></line>
+        <line x1="21" y1="12" x2="23" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+      `;
+      const moonSvg = `<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>`;
+
+      function applyTheme(themeName) {
+        htmlEl.setAttribute('data-theme', themeName);
+        try { localStorage.setItem('sam_vn_haute_emerald_theme', themeName); } catch (e) {}
+
+        if (themeName === 'light') {
+          themeToggleLabel.textContent = 'Dark Mode';
+          themeIconSvg.innerHTML = moonSvg;
+          themeColorMeta.setAttribute('content', '#dfe8fb');
+        } else {
+          themeToggleLabel.textContent = 'Light Mode';
+          themeIconSvg.innerHTML = sunSvg;
+          themeColorMeta.setAttribute('content', '#070b16');
+        }
+        if (window.__setEmerald3DTheme) {
+          window.__setEmerald3DTheme(themeName);
+        }
+      }
+
+      let savedTheme = 'dark';
+      try { savedTheme = localStorage.getItem('sam_vn_haute_emerald_theme') || 'dark'; } catch (e) {}
+      applyTheme(savedTheme);
+
+      themeToggleBtn.addEventListener('click', () => {
+        const nextTheme = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(nextTheme);
+      });
+
+      /* ========================================================================
+         4. POINTER SPOTLIGHT & RIPPLE INTERACTIONS
+         ======================================================================== */
+      const glassCards = document.querySelectorAll('.liquid-glass-card');
+      function updateSpotlight(clientX, clientY) {
+        glassCards.forEach((card) => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty('--spot-x', `${clientX - r.left}px`);
+          card.style.setProperty('--spot-y', `${clientY - r.top}px`);
+        });
+      }
+
+      window.addEventListener('pointermove', (e) => {
+        updateSpotlight(e.clientX, e.clientY);
+      }, { passive: true });
+
+      window.addEventListener('touchmove', (e) => {
+        if (e.touches && e.touches[0]) {
+          updateSpotlight(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+
+      document.querySelectorAll('.ripple-surface').forEach((el) => {
+        el.addEventListener('pointerdown', (e) => {
+          const r = el.getBoundingClientRect();
+          const diameter = Math.max(r.width, r.height);
+          const wave = document.createElement('span');
+          wave.className = 'ripple-wave';
+          wave.style.width = wave.style.height = `${diameter}px`;
+          wave.style.left = `${e.clientX - r.left - diameter / 2}px`;
+          wave.style.top = `${e.clientY - r.top - diameter / 2}px`;
+          el.appendChild(wave);
+          setTimeout(() => wave.remove(), 660);
+        }, { passive: true });
+      });
+
+      /* ========================================================================
+         5. PLAN SELECTION, COPY HELPER & TOAST
+         ======================================================================== */
+      const toastBanner = document.getElementById('toastBanner');
+      let toastTimer = null;
+      function showToast(message) {
+        toastBanner.textContent = message;
+        toastBanner.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBanner.classList.remove('show');
+        }, 2600);
+      }
+
+      const planButtons = document.querySelectorAll('.plan-card-btn');
+      const selectedPlanDisplay = document.getElementById('selectedPlanDisplay');
+      let currentSelectedPlan = 'Gói 1 Tháng (🎁 Tặng 1  ngày): 35.000VNĐ';
+
+      planButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          planButtons.forEach((b) => {
+            b.classList.remove('selected');
+            b.setAttribute('aria-checked', 'false');
+          });
+          btn.classList.add('selected');
+          btn.setAttribute('aria-checked', 'true');
+
+          currentSelectedPlan = btn.getAttribute('data-plan');
+          selectedPlanDisplay.innerHTML = `
+            <span class="led-pulse-dot" aria-hidden="true"></span>
+            <span>Gói đã chọn: <strong>${currentSelectedPlan}</strong></span>
+          `;
+          showToast('Đã chọn: ' + currentSelectedPlan);
+        });
+      });
+
+      document.getElementById('copyTransferTextBtn').addEventListener('click', () => {
+        const text = 'Share App Mod VN - ' + currentSelectedPlan;
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Đã sao chép nội dung chuyển khoản');
+        } catch (err) {
+          showToast('Không thể sao chép tự động');
+        }
+        document.body.removeChild(ta);
+      });
+
+      /* ========================================================================
+         6. QR ZOOM MODAL & FOOTER SCROLL
+         ======================================================================== */
+      const qrModalBackdrop = document.getElementById('qrModalBackdrop');
+      const qrFrameBox = document.getElementById('qrFrameBox');
+      const openQrModalBtn = document.getElementById('openQrModalBtn');
+      const closeQrModalBtn = document.getElementById('closeQrModalBtn');
+
+      const openQrModal = () => qrModalBackdrop.classList.add('open');
+      const closeQrModal = () => qrModalBackdrop.classList.remove('open');
+
+      qrFrameBox.addEventListener('click', openQrModal);
+      qrFrameBox.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openQrModal();
+        }
+      });
+      openQrModalBtn.addEventListener('click', openQrModal);
+      closeQrModalBtn.addEventListener('click', closeQrModal);
+      qrModalBackdrop.addEventListener('click', (e) => {
+        if (e.target === qrModalBackdrop) closeQrModal();
+      });
+
+      document.getElementById('scrollTopBtn').addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+      document.getElementById('currentYearSpan').textContent = new Date().getFullYear();
+
+      /* ========================================================================
+         7. HAUTE EMERALD 3D ANDROID BACKGROUND & FLOATING MASCOTS (THREE.JS)
+         ======================================================================== */
+      function initHauteEmeraldAndroid3D() {
+        const wrap = document.getElementById('haute-emerald-3d-canvas-wrap');
+        if (!wrap || typeof THREE === 'undefined') return;
+
+        let scene, camera, renderer;
+        let rootGroup, techHubGroup, outerRing, midRing, innerRing, energyCore, ribbonLoop, circuitFloor;
+        let androidMascots = [];
+        let ambientSparkles;
+
+        let targetTiltX = 0;
+        let targetTiltY = 0;
+        let scrollZShift = 0;
+
+        try {
+          scene = new THREE.Scene();
+
+          camera = new THREE.PerspectiveCamera(44, window.innerWidth / window.innerHeight, 0.1, 100);
+          camera.position.set(0, 0.1, 8.8);
+
+          renderer = new THREE.WebGLRenderer({
+            alpha: true,
+            antialias: true,
+            powerPreference: 'high-performance'
+          });
+          renderer.setSize(window.innerWidth, window.innerHeight);
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+          renderer.toneMapping = THREE.ACESFilmicToneMapping;
+          renderer.toneMappingExposure = 1.38;
+          wrap.appendChild(renderer.domElement);
+
+          // Procedural studio reflection map via PMREMGenerator
+          const pmrem = new THREE.PMREMGenerator(renderer);
+          pmrem.compileEquirectangularShader();
+          const studioEnv = new THREE.Scene();
+          studioEnv.add(new THREE.Mesh(
+            new THREE.SphereGeometry(18, 20, 14),
+            new THREE.MeshBasicMaterial({ color: 0x051814, side: THREE.BackSide })
+          ));
+          const emeraldPanel = new THREE.Mesh(
+            new THREE.PlaneGeometry(14, 6),
+            new THREE.MeshBasicMaterial({ color: 0x10e58d, side: THREE.DoubleSide })
+          );
+          emeraldPanel.position.set(-7, 5, 7);
+          emeraldPanel.lookAt(0, 0, 0);
+          studioEnv.add(emeraldPanel);
+
+          const skyPanel = new THREE.Mesh(
+            new THREE.PlaneGeometry(14, 6),
+            new THREE.MeshBasicMaterial({ color: 0x5cc8ff, side: THREE.DoubleSide })
+          );
+          skyPanel.position.set(7, 6, 6);
+          skyPanel.lookAt(0, 0, 0);
+          studioEnv.add(skyPanel);
+
+          const envTarget = pmrem.fromScene(studioEnv, 0.04);
+          scene.environment = envTarget.texture;
+          pmrem.dispose();
+
+          // Studio & Haute Emerald Lighting
+          const hemiLight = new THREE.HemisphereLight(0x6ee7b7, 0x052e24, 1.15);
+          scene.add(hemiLight);
+
+          const dirLight = new THREE.DirectionalLight(0xffffff, 2.45);
+          dirLight.position.set(4.5, 7, 7);
+          scene.add(dirLight);
+
+          const emeraldPointA = new THREE.PointLight(0x10e58d, 4.2, 28);
+          emeraldPointA.position.set(-4.8, 2.6, 4.5);
+          scene.add(emeraldPointA);
+
+          const emeraldPointB = new THREE.PointLight(0x34d399, 3.8, 28);
+          emeraldPointB.position.set(4.8, -2.2, 4.5);
+          scene.add(emeraldPointB);
+
+          // Haute Emerald Green Luxury Materials
+          const emeraldArmorMat = new THREE.MeshPhysicalMaterial({
+            color: 0x10e58d,
+            emissive: 0x045d3b,
+            emissiveIntensity: 0.45,
+            metalness: 0.72,
+            roughness: 0.14,
+            clearcoat: 1.0,
+            clearcoatRoughness: 0.05
+          });
+
+          const emeraldTrimMat = new THREE.MeshPhysicalMaterial({
+            color: 0x059669,
+            emissive: 0x064e3b,
+            emissiveIntensity: 0.35,
+            metalness: 0.82,
+            roughness: 0.16,
+            clearcoat: 0.9
+          });
+
+          const glassSheenMat = new THREE.MeshPhysicalMaterial({
+            color: 0xa7f3d0,
+            metalness: 0.08,
+            roughness: 0.04,
+            transparent: true,
+            opacity: 0.34,
+            clearcoat: 1.0
+          });
+
+          const ledEyeMat = new THREE.MeshStandardMaterial({
+            color: 0xf0fff8,
+            emissive: 0x5cc8ff,
+            emissiveIntensity: 3.1,
+            roughness: 0.1
+          });
+
+          const goldAccentMat = new THREE.MeshStandardMaterial({
+            color: 0xfde68a,
+            emissive: 0x78350f,
+            emissiveIntensity: 0.3,
+            metalness: 0.92,
+            roughness: 0.14
+          });
+
+          window.__setEmerald3DTheme = function (themeName) {
+            if (themeName === 'light') {
+              emeraldArmorMat.color.setHex(0x059669);
+              emeraldArmorMat.emissiveIntensity = 0.25;
+              hemiLight.intensity = 1.2;
+              if (circuitFloor) circuitFloor.material.opacity = 0.2;
+            } else {
+              emeraldArmorMat.color.setHex(0x10e58d);
+              emeraldArmorMat.emissiveIntensity = 0.45;
+              hemiLight.intensity = 1.15;
+              if (circuitFloor) circuitFloor.material.opacity = 0.16;
+            }
+          };
+
+          rootGroup = new THREE.Group();
+          scene.add(rootGroup);
+
+          // Circuit Horizon Grid
+          circuitFloor = new THREE.GridHelper(32, 32, 0x10e58d, 0x065f46);
+          circuitFloor.position.set(0, -4.2, -3.4);
+          circuitFloor.material.transparent = true;
+          circuitFloor.material.opacity = 0.16;
+          rootGroup.add(circuitFloor);
+
+          // Central Haute Emerald 3D Technology Core & Data Ribbon
+          techHubGroup = new THREE.Group();
+          techHubGroup.position.set(0, 0.1, -3.2);
+          rootGroup.add(techHubGroup);
+
+          outerRing = new THREE.Mesh(
+            new THREE.TorusGeometry(3.15, 0.028, 16, 96),
+            emeraldArmorMat
+          );
+          outerRing.rotation.x = Math.PI * 0.34;
+          techHubGroup.add(outerRing);
+
+          midRing = new THREE.Mesh(
+            new THREE.TorusGeometry(2.55, 0.022, 16, 84),
+            goldAccentMat
+          );
+          midRing.rotation.y = Math.PI * 0.26;
+          techHubGroup.add(midRing);
+
+          innerRing = new THREE.Mesh(
+            new THREE.TorusGeometry(1.75, 0.024, 16, 72),
+            new THREE.MeshBasicMaterial({ color: 0x5cc8ff, transparent: true, opacity: 0.55 })
+          );
+          techHubGroup.add(innerRing);
+
+          energyCore = new THREE.Mesh(
+            new THREE.OctahedronGeometry(0.95, 1),
+            new THREE.MeshBasicMaterial({ color: 0x10e58d, wireframe: true, transparent: true, opacity: 0.26 })
+          );
+          techHubGroup.add(energyCore);
+
+          // Flowing Haute Emerald 3D Data Ribbon around Tech Hub
+          const ribbonCurvePoints = [];
+          for (let i = 0; i <= 48; i++) {
+            const angle = (i / 48) * Math.PI * 2;
+            ribbonCurvePoints.push(new THREE.Vector3(
+              Math.cos(angle) * 2.85,
+              Math.sin(angle * 2) * 0.52,
+              Math.sin(angle) * 2.85
+            ));
+          }
+          const ribbonCurve = new THREE.CatmullRomCurve3(ribbonCurvePoints, true);
+          ribbonLoop = new THREE.Mesh(
+            new THREE.TubeGeometry(ribbonCurve, 96, 0.024, 10, true),
+            new THREE.MeshStandardMaterial({
+              color: 0x34d399,
+              emissive: 0x10e58d,
+              emissiveIntensity: 1.4,
+              roughness: 0.2
+            })
+          );
+          techHubGroup.add(ribbonLoop);
+
+          // Shared Geometries for Haute Emerald 3D Android Mascots
+          const domeGeo = new THREE.SphereGeometry(0.68, 36, 24, 0, Math.PI * 2, 0, Math.PI * 0.52);
+          const domeGlassGeo = new THREE.SphereGeometry(0.72, 36, 24, 0, Math.PI * 2, 0, Math.PI * 0.53);
+          const bodyUpperGeo = new THREE.CylinderGeometry(0.68, 0.65, 0.42, 36);
+          const bodyLowerGeo = new THREE.CylinderGeometry(0.64, 0.60, 0.36, 36);
+          const eyeBallGeo = new THREE.SphereGeometry(0.075, 16, 16);
+          const antennaBarGeo = new THREE.CylinderGeometry(0.022, 0.026, 0.36, 12);
+          const antennaBallGeo = new THREE.SphereGeometry(0.044, 14, 14);
+          const coreBadgeGeo = new THREE.OctahedronGeometry(0.14, 0);
+
+          function buildLimb(radius, length) {
+            const limbGroup = new THREE.Group();
+            const shaft = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius, length, 20), emeraldArmorMat);
+            const capTop = new THREE.Mesh(new THREE.SphereGeometry(radius, 20, 14), emeraldArmorMat);
+            capTop.position.y = length / 2;
+            const capBot = new THREE.Mesh(new THREE.SphereGeometry(radius, 20, 14), emeraldArmorMat);
+            capBot.position.y = -length / 2;
+            limbGroup.add(shaft, capTop, capBot);
+            return limbGroup;
+          }
+
+          function createEmeraldAndroidMascot(cfg) {
+            const mascotRoot = new THREE.Group();
+
+            // Head assembly
+            const headGroup = new THREE.Group();
+            headGroup.position.set(0, 0.54, 0);
+            mascotRoot.add(headGroup);
+
+            const headDome = new THREE.Mesh(domeGeo, emeraldArmorMat);
+            const headGlass = new THREE.Mesh(domeGlassGeo, glassSheenMat);
+            headGroup.add(headDome, headGlass);
+
+            [-0.27, 0.27].forEach((ex) => {
+              const eye = new THREE.Mesh(eyeBallGeo, ledEyeMat);
+              eye.position.set(ex, 0.3, 0.63);
+              headGroup.add(eye);
+            });
+
+            [-1, 1].forEach((dir) => {
+              const ant = new THREE.Group();
+              const bar = new THREE.Mesh(antennaBarGeo, emeraldArmorMat);
+              bar.position.y = 0.18;
+              const tip = new THREE.Mesh(antennaBallGeo, emeraldArmorMat);
+              tip.position.y = 0.36;
+              ant.add(bar, tip);
+              ant.position.set(dir * 0.33, 0.56, 0);
+              ant.rotation.z = -dir * 0.45;
+              headGroup.add(ant);
+            });
+
+            // Torso assembly with Haute Emerald energy gem
+            const bodyUpper = new THREE.Mesh(bodyUpperGeo, emeraldArmorMat);
+            bodyUpper.position.set(0, 0.28, 0);
+            const bodyLower = new THREE.Mesh(bodyLowerGeo, emeraldTrimMat);
+            bodyLower.position.set(0, -0.28, 0);
+            const chestGem = new THREE.Mesh(coreBadgeGeo, goldAccentMat);
+            chestGem.position.set(0, 0.04, 0.68);
+            mascotRoot.add(bodyUpper, bodyLower, chestGem);
+
+            // Arms & Legs
+            const leftArm = buildLimb(0.14, 0.56);
+            leftArm.position.set(-0.88, 0.04, 0);
+            leftArm.rotation.z = 0.16;
+            mascotRoot.add(leftArm);
+
+            const rightArm = buildLimb(0.14, 0.56);
+            rightArm.position.set(0.88, 0.1, 0.05);
+            rightArm.rotation.z = -0.34;
+            rightArm.rotation.x = -0.2;
+            mascotRoot.add(rightArm);
+
+            const leftLeg = buildLimb(0.15, 0.44);
+            leftLeg.position.set(-0.28, -0.68, 0);
+            mascotRoot.add(leftLeg);
+
+            const rightLeg = buildLimb(0.15, 0.44);
+            rightLeg.position.set(0.28, -0.68, 0);
+            mascotRoot.add(rightLeg);
+
+            mascotRoot.rotation.set(cfg.rotX, cfg.rotY, cfg.rotZ);
+            rootGroup.add(mascotRoot);
+
+            return {
+              root: mascotRoot,
+              head: headGroup,
+              gem: chestGem,
+              rightArm,
+              leftArm,
+              cfg,
+              anchorPos: new THREE.Vector3()
+            };
+          }
+
+          // Framed around mobile portrait & computer widescreen so central glass card stays crisp
+          const mascotSpecs = [
+            {
+              mobilePos: [-1.18, 2.38, 0.2],
+              desktopPos: [-3.25, 0.65, 0.5],
+              mobileScale: 0.96,
+              desktopScale: 1.42,
+              rotX: 0.08,
+              rotY: 0.52,
+              rotZ: -0.05,
+              speed: 1.3,
+              amp: 0.15,
+              phase: 0.0
+            },
+            {
+              mobilePos: [1.18, -2.15, 0.15],
+              desktopPos: [3.28, -0.35, 0.4],
+              mobileScale: 0.92,
+              desktopScale: 1.34,
+              rotX: 0.06,
+              rotY: -0.52,
+              rotZ: 0.06,
+              speed: 1.5,
+              amp: 0.16,
+              phase: 2.1
+            },
+            {
+              mobilePos: [0.0, 0.25, -1.75],
+              desktopPos: [0.0, 0.28, -1.55],
+              mobileScale: 0.88,
+              desktopScale: 1.22,
+              rotX: 0.04,
+              rotY: 0.0,
+              rotZ: 0.0,
+              speed: 1.15,
+              amp: 0.13,
+              phase: 4.2
+            }
+          ];
+
+          androidMascots = mascotSpecs.map((spec) => createEmeraldAndroidMascot(spec));
+
+          // Soft Haute Emerald Particles
+          const sparkleCount = 95;
+          const spGeo = new THREE.BufferGeometry();
+          const spPos = new Float32Array(sparkleCount * 3);
+          for (let i = 0; i < sparkleCount * 3; i += 3) {
+            spPos[i] = (Math.random() - 0.5) * 13;
+            spPos[i + 1] = (Math.random() - 0.5) * 13;
+            spPos[i + 2] = (Math.random() - 0.5) * 7 - 1;
+          }
+          spGeo.setAttribute('position', new THREE.BufferAttribute(spPos, 3));
+          ambientSparkles = new THREE.Points(
+            spGeo,
+            new THREE.PointsMaterial({
+              color: 0x10e58d,
+              size: 0.068,
+              transparent: true,
+              opacity: 0.78
+            })
+          );
+          scene.add(ambientSparkles);
+
+          function layoutSceneForViewport() {
+            const w = window.innerWidth;
+            const h = window.innerHeight;
+            camera.aspect = w / h;
+            camera.updateProjectionMatrix();
+            renderer.setSize(w, h);
+
+            const isCompact = w < 768;
+            techHubGroup.scale.setScalar(isCompact ? 0.86 : 1.14);
+
+            androidMascots.forEach((item) => {
+              const p = isCompact ? item.cfg.mobilePos : item.cfg.desktopPos;
+              const s = isCompact ? item.cfg.mobileScale : item.cfg.desktopScale;
+              item.anchorPos.set(p[0], p[1], p[2]);
+              item.root.position.copy(item.anchorPos);
+              item.root.scale.setScalar(s);
+            });
+          }
+          layoutSceneForViewport();
+          window.addEventListener('resize', layoutSceneForViewport, { passive: true });
+
+          window.addEventListener('pointermove', (e) => {
+            const nx = (e.clientX / window.innerWidth) * 2 - 1;
+            const ny = (e.clientY / window.innerHeight) * 2 - 1;
+            targetTiltY = nx * 0.25;
+            targetTiltX = ny * 0.16;
+          }, { passive: true });
+
+          window.addEventListener('deviceorientation', (e) => {
+            if (e.gamma !== null && e.beta !== null) {
+              const gx = Math.max(-35, Math.min(35, e.gamma)) / 35;
+              const by = Math.max(-35, Math.min(35, e.beta - 45)) / 35;
+              targetTiltY = gx * 0.25;
+              targetTiltX = by * 0.16;
+            }
+          }, { passive: true });
+
+          window.addEventListener('scroll', () => {
+            const maxS = Math.max(1, document.body.scrollHeight - window.innerHeight);
+            scrollZShift = (window.scrollY / maxS) * 1.05;
+          }, { passive: true });
+
+          // Natural smooth animation loop using delta time
+          let prevTime = performance.now();
+          let simTime = 0;
+
+          // Accurate Android display refresh rate & rolling FPS detector
+          const fpsState = {
+            detectedHz: 60,
+            currentFps: 60,
+            vsyncSamples: [],
+            frameTimes: [],
+            calibrated: false,
+            lastTick: performance.now()
+          };
+
+          function calibrateDisplayRefreshRate(now) {
+            const interval = now - fpsState.lastTick;
+            fpsState.lastTick = now;
+            if (interval > 3 && interval < 120) {
+              fpsState.vsyncSamples.push(interval);
+              if (fpsState.vsyncSamples.length >= 24) {
+                const sorted = [...fpsState.vsyncSamples].sort((a, b) => a - b);
+                const trimmed = sorted.slice(4, sorted.length - 4);
+                const avgMs = trimmed.reduce((acc, v) => acc + v, 0) / trimmed.length;
+                const measuredHz = 1000 / avgMs;
+                const commonRates = [60, 90, 120, 144];
+                let nearestHz = commonRates[0];
+                let minDiff = Math.abs(measuredHz - commonRates[0]);
+                for (let i = 1; i < commonRates.length; i++) {
+                  const diff = Math.abs(measuredHz - commonRates[i]);
+                  if (diff < minDiff) {
+                    minDiff = diff;
+                    nearestHz = commonRates[i];
+                  }
+                }
+                fpsState.detectedHz = minDiff <= 9 ? nearestHz : Math.round(measuredHz);
+                fpsState.calibrated = true;
+              }
+            }
+          }
+
+          function renderFrame(now) {
+            requestAnimationFrame(renderFrame);
+            calibrateDisplayRefreshRate(now);
+
+            const dt = Math.min((now - prevTime) * 0.001, 0.05);
+            prevTime = now;
+            simTime += dt;
+
+            if (dt > 0.0005) {
+              const instFps = 1 / dt;
+              fpsState.frameTimes.push(instFps);
+              if (fpsState.frameTimes.length > 20) fpsState.frameTimes.shift();
+              fpsState.currentFps = Math.round(
+                fpsState.frameTimes.reduce((a, b) => a + b, 0) / fpsState.frameTimes.length
+              );
+            }
+
+            const refreshScale = Math.min(1.15, Math.max(0.85, 60 / Math.max(30, fpsState.detectedHz)));
+            const lerpFactor = 1 - Math.exp(-6.5 * dt * refreshScale);
+
+            rootGroup.rotation.y += (targetTiltY - rootGroup.rotation.y) * lerpFactor;
+            rootGroup.rotation.x += (targetTiltX - rootGroup.rotation.x) * lerpFactor;
+            camera.position.z += (8.8 - scrollZShift - camera.position.z) * lerpFactor;
+
+            outerRing.rotation.z = simTime * 0.34;
+            midRing.rotation.x = simTime * 0.46;
+            innerRing.rotation.z = -simTime * 0.58;
+            energyCore.rotation.y = simTime * 0.52;
+            energyCore.rotation.x = simTime * 0.32;
+            ribbonLoop.rotation.y = simTime * 0.28;
+
+            if (circuitFloor) {
+              circuitFloor.position.z = -3.4 + ((simTime * 0.35) % 1.0);
+            }
+
+            for (let i = 0; i < androidMascots.length; i++) {
+              const m = androidMascots[i];
+              const c = m.cfg;
+              m.root.position.y = m.anchorPos.y + Math.sin(simTime * c.speed + c.phase) * c.amp;
+              m.root.rotation.y = c.rotY + Math.sin(simTime * 0.8 + c.phase) * 0.16;
+              m.head.rotation.y = Math.sin(simTime * 1.2 + c.phase) * 0.14;
+              m.gem.rotation.y = simTime * 2.0;
+              m.rightArm.rotation.z = -0.34 + Math.sin(simTime * 2.2 + c.phase) * 0.16;
+              m.leftArm.rotation.z = 0.16 - Math.sin(simTime * 1.8 + c.phase) * 0.07;
+            }
+
+            ambientSparkles.rotation.y = simTime * 0.035;
+            renderer.render(scene, camera);
+          }
+
+          requestAnimationFrame(renderFrame);
+        } catch (err) {
+          wrap.style.display = 'none';
+        }
+      }
+
+      window.addEventListener('load', initHauteEmeraldAndroid3D);
+    })();
+  </script>
+</body>
+</html>
